@@ -194,10 +194,10 @@ namespace Esercizio1_WebForms
                     return;
                 }
             }
-            else if (e.Item.Value == "edit")
-            {
-                // Passo 3b — precompilare il form (da fare dopo)
-            }
+            //else if (e.Item.Value == "edit")
+            //{
+            //    // Passo 3b — precompilare il form (da fare dopo)
+            //}
 
             RadGridProdotti.Rebind();
         }

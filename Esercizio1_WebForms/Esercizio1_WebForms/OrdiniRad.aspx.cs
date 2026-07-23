@@ -15,7 +15,7 @@ namespace Esercizio1_WebForms
 
         protected void Page_Load(object sender, EventArgs e)
         {
-            // NB: qui non serve NIENTE per la griglia.
+            // NB:qui non serve NIENTE per la griglia.
             //   La master si carica da sola via NeedDataSource (come in ProdottiRad),
         }
 
